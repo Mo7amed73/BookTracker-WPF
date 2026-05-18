@@ -1,0 +1,54 @@
+﻿<Window x:Class="book_reading.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:book_reading"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#F5F5F5" Padding="10" Margin="5,5,5,15" CornerRadius="5">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <TextBlock Text="Book Title:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <TextBox x:Name="txtNewTitle" KeyDown="txtNewBook_KeyDown" Width="200" Height="25" Margin="0,0,15,0"/>
+
+                <TextBlock Text="Total Pages:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <TextBox x:Name="txtNewPages" KeyDown="txtNewBook_KeyDown" Width="80" Height="25" Margin="0,0,15,0"/>
+
+                <Button Content="Add Book" Click="btnAddBook_Click" Width="100" Height="25" Background="#4CAF50" Foreground="White" FontWeight="Bold"/>
+            </StackPanel>
+        </Border>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <GroupBox Header="Reading Now" Grid.Column="0" Margin="5" BorderBrush="Blue">
+                <DockPanel>
+                    <Button Content="Update Progress" Click="btnUpdateProgress_Click" DockPanel.Dock="Bottom" Height="30" Margin="0,5,0,0"/>
+                    <ListBox x:Name="lstReading" MouseDoubleClick="lst_MouseDoubleClick" DisplayMemberPath="Title"/>
+                </DockPanel>
+            </GroupBox>
+
+            <GroupBox Header="To Be Read" Grid.Column="1" Margin="5" BorderBrush="Orange">
+                <DockPanel>
+                    <Button Content="Start Reading" Click="btnStartReading_Click" DockPanel.Dock="Bottom" Height="30" Margin="0,5,0,0"/>
+                    <ListBox x:Name="lstToRead" MouseDoubleClick="lst_MouseDoubleClick" DisplayMemberPath="Title"/>
+                </DockPanel>
+            </GroupBox>
+
+            <GroupBox Header="Finished" Grid.Column="2" Margin="5" BorderBrush="Green">
+                <ListBox x:Name="lstFinished" MouseDoubleClick="lst_MouseDoubleClick" DisplayMemberPath="Title"/>
+            </GroupBox>
+        </Grid>
+    </Grid>
+</Window>

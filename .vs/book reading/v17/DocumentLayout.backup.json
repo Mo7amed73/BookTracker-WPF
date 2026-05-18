@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|c:\\users\\ehaba\\onedrive\\desktop\\visual p\\book reading\\book reading\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|solutionrelative:book reading\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|solutionrelative:book reading\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\progresswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|solutionrelative:book reading\\progresswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\bookdetailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|solutionrelative:book reading\\bookdetailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\bookdetailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|solutionrelative:book reading\\bookdetailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\progresswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|solutionrelative:book reading\\progresswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\bookmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5721C3-5D22-482B-9ED1-903C11F76E39}|book reading\\book reading.csproj|solutionrelative:book reading\\bookmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProgressWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\ProgressWindow.xaml.cs",
+              "RelativeDocumentMoniker": "book reading\\ProgressWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\ProgressWindow.xaml.cs",
+              "RelativeToolTip": "book reading\\ProgressWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T06:49:18.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookDetailWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\BookDetailWindow.xaml",
+              "RelativeDocumentMoniker": "book reading\\BookDetailWindow.xaml",
+              "ToolTip": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\BookDetailWindow.xaml",
+              "RelativeToolTip": "book reading\\BookDetailWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-15T06:27:37.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "book reading\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\MainWindow.xaml",
+              "RelativeToolTip": "book reading\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T17:59:27.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookDetailWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\BookDetailWindow.xaml.cs",
+              "RelativeDocumentMoniker": "book reading\\BookDetailWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\BookDetailWindow.xaml.cs",
+              "RelativeToolTip": "book reading\\BookDetailWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T06:50:47.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProgressWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\ProgressWindow.xaml",
+              "RelativeDocumentMoniker": "book reading\\ProgressWindow.xaml",
+              "ToolTip": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\ProgressWindow.xaml",
+              "RelativeToolTip": "book reading\\ProgressWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T18:45:05.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "book reading\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\MainWindow.xaml.cs",
+              "RelativeToolTip": "book reading\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T17:59:25.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookModel.cs",
+              "DocumentMoniker": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\BookModel.cs",
+              "RelativeDocumentMoniker": "book reading\\BookModel.cs",
+              "ToolTip": "C:\\Users\\ehaba\\OneDrive\\Desktop\\visual p\\book reading\\book reading\\BookModel.cs",
+              "RelativeToolTip": "book reading\\BookModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T06:45:46.186Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
